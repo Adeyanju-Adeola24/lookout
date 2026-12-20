@@ -1,0 +1,21 @@
+{
+  "name": "lookout",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Continuous exposure monitor for small estates: asset inventory, exposure checks and differential alerting for authorised targets.",
+  "main": "src/server.js",
+  "bin": {
+    "lookout": "bin/lookout.js"
+  },
+  "scripts": {
+    "start": "node bin/lookout.js serve",
+    "test": "node --test test/*.test.js",
+    "scan": "node bin/lookout.js scan",
+    "docs": "node scripts/build-docs.mjs"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "license": "MIT"
+}

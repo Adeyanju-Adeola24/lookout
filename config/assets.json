@@ -1,0 +1,30 @@
+{
+  "targets": [
+    {
+      "name": "vps-estate",
+      "hosts": [
+        "adetoun-adams.69-169-103-28.sslip.io",
+        "calc.69-169-103-28.sslip.io",
+        "hollap.69-169-103-28.sslip.io",
+        "branch1.69-169-103-28.sslip.io",
+        "branch2.69-169-103-28.sslip.io",
+        "branch3.69-169-103-28.sslip.io",
+        "branch4.69-169-103-28.sslip.io",
+        "api.69-169-103-28.sslip.io",
+        "dl.69-169-103-28.sslip.io",
+        "app.69-169-103-28.sslip.io",
+        "status.69-169-103-28.sslip.io"
+      ],
+      "urls": [
+        "https://status.69-169-103-28.sslip.io/",
+        "https://api.69-169-103-28.sslip.io/",
+        "https://app.69-169-103-28.sslip.io/",
+        "https://calc.69-169-103-28.sslip.io/",
+        "https://hollap.69-169-103-28.sslip.io/"
+      ],
+      "severity": "low,medium,high,critical",
+      "notes": "Nginx vhosts on this box (69.169.103.28), sslip.io + Let's Encrypt. Owned and operated by the VPS owner.",
+      "authorized": true
+    }
+  ]
+}
